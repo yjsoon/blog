@@ -1,0 +1,36 @@
+---
+author: "yjsoon"
+pubDatetime: 2026-12-28T00:00:00.000Z
+title: "TokenShelf"
+description: "A library of 100+ prompts from experts, ranked by recency, categorised by topic, and estimated by how much they would ruin your usage limits."
+tags: ["ai", "coding", "vibe-coding", "projects"]
+featured: false
+draft: false
+---
+
+import { Image } from "astro:assets";
+import LinkedInBacklink from "@/components/LinkedInBacklink.astro";
+import tokenshelfLibrary from "../../assets/images/2026/12/tokenshelf-library.jpg";
+
+Made something new because of two things:
+
+1\) This holiday season, [Anthropic](https://www.anthropic.com) has Claude on 2x limits, Grok Bot has 2x limits, [OpenAI](https://openai.com) has ChatGPT Astra 6.3 at 3x and have been dropping resets every day. As a kiasu Singaporean, I feel obliged to use up all these tokens I'm paying for.
+
+2\) AI folks on X\* have been dropping all these fun prompts, such as "find every implicit invariant" by the esteemed poteto / [Lauren Tan](https://www.linkedin.com/in/laurenelizabethtan). They're useful for burning up tokens, and also very educational - a great way for beginning builders (and me, because what the hell are implicit invariants) to learn all the technical vocabulary to prompt effectively! (Prompt engineering is, apparently, back.)
+
+I'd been bookmarking all these tweets on X, trying out a couple, and never coming back to them. One day, I thought, why not build a site for me and my agents to use? A few million tokens later, mostly in Amp, here's TokenShelf: [tokenshelf.tk.sg](https://tokenshelf.tk.sg)
+
+<figure>
+  <Image
+    src={tokenshelfLibrary}
+    alt="The TokenShelf library page, titled Prompts for coding agents, with a search bar, category and sorting filters, a prompt card with a Copy button and a damage rating, and a black cat mascot lying on a stack of books."
+  />
+</figure>
+
+Featuring a library of 100+ prompts from experts, ranked by recency, categorised by topic, and estimated by how much they would ruin your usage limits. There's also a glossary of terms, with a quiz! And a cat mascot called, er, JRR Token. (Sorry.)
+
+Open source! Suggestions / prompts / features can go to [github.com/yjsoon/tokenshelf](https://github.com/yjsoon/tokenshelf).
+
+\* That really is where all the AI news is nowadays - look for me at [x.com/yjsoon](https://x.com/yjsoon).
+
+<LinkedInBacklink href="https://www.linkedin.com/feed/update/urn:li:activity:7543169010213736448/" />
